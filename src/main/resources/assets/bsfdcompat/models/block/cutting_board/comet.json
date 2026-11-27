@@ -1,0 +1,7 @@
+{
+  "parent": "bsfdcompat:block/blue_skies_cutting_board",
+  "textures": {
+    "main": "bsfdcompat:block/cutting_board/comet",
+    "particle": "bsfdcompat:block/cutting_board/comet"
+  }
+}

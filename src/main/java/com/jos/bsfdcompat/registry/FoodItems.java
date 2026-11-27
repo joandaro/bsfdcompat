@@ -11,19 +11,31 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import com.legacy.blue_skies.items.BlackBrewberryItem;
 
 public final class FoodItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, BSFDCompat.MODID);
 
     public static final RegistryObject<Item> SOLNUT_BUTTER_TOAST = food("solnut_butter_toast", 6, 0.6F);
-    public static final RegistryObject<Item> MIXED_NUT_COOKIE = snack("mixed_nut_cookie", 3, 0.4F);
-    public static final RegistryObject<Item> MIXED_NUT_BRITTLE = snack("mixed_nut_brittle", 4, 0.6F);
+    public static final RegistryObject<Item> MIXED_NUT_COOKIE = snack("mixed_nut_cookie", 2, 0.4F);
+    public static final RegistryObject<Item> MIXED_NUT_BRITTLE = snack("mixed_nut_brittle", 2, 0.6F);
     public static final RegistryObject<Item> NUT_ENERGY_BAR = snack("nut_energy_bar", 6, 0.8F);
     public static final RegistryObject<Item> COMET_BERRY_TART = food("comet_berry_tart", 6, 0.5F);
     public static final RegistryObject<Item> BERRIES_COOKIE = snack("berries_cookie", 3, 0.3F);
     public static final RegistryObject<Item> PINK_BREWBERRY_MACARON = snack("pink_brewberry_macaron", 4, 0.4F);
     public static final RegistryObject<Item> BLACK_BREWBERRY_GUMMIES = snack("black_brewberry_gummies", 2, 0.2F);
+    public static final RegistryObject<Item> RAINBOW_BREWBERRY =
+            ITEMS.register("rainbow_brewberry", () ->
+                    new BlackBrewberryItem(new Item.Properties().food(
+                            new FoodProperties.Builder()
+                                    .nutrition(6)
+                                    .saturationMod(1.2F)
+                                    .alwaysEat()
+                                    .effect(() -> new MobEffectInstance(
+                                            MobEffects.REGENERATION,
+                                            5 * 20, 3), 1.0F)
+                                    .build())));
     public static final RegistryObject<Item> SCALEFRUIT_TURNOVER = food("scalefruit_turnover", 6, 0.5F);
     public static final RegistryObject<Item> CRESCENT_FRUIT_BREAD = food("crescent_fruit_bread", 7, 0.6F);
     public static final RegistryObject<Item> WINTER_LEAF_ROLL = food("winter_leaf_roll", 6, 0.6F);

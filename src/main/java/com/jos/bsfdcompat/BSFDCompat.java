@@ -11,6 +11,7 @@ import com.jos.bsfdcompat.registry.SoilRegistry;
 import net.minecraft.world.level.block.ComposterBlock;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.registries.ForgeRegistries;
+import com.jos.bsfdcompat.registry.CuttingBoardRegistry;
 
 @Mod(BSFDCompat.MODID)
 public final class BSFDCompat {
@@ -41,7 +42,12 @@ public final class BSFDCompat {
         KitchenRegistry.RECIPE_SERIALIZERS.register(modEventBus);
         SoilRegistry.BLOCKS.register(modEventBus);
         SoilRegistry.ITEMS.register(modEventBus);
+        CuttingBoardRegistry.BLOCKS.register(modEventBus);
+        CuttingBoardRegistry.ITEMS.register(modEventBus);
+        CuttingBoardRegistry.BLOCK_ENTITIES.register(modEventBus);
+        CuttingBoardRegistry.RECIPE_SERIALIZERS.register(modEventBus);
 
+        modEventBus.addListener(CuttingBoardRegistry::addCreativeTabContents);
         modEventBus.addListener(SoilRegistry::addCreativeTabContents);
         modEventBus.addListener(RawCuts::addCreativeTabContents);
         modEventBus.addListener(FoodItems::addCreativeTabContents);

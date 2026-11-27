@@ -1,0 +1,109 @@
+{
+  "variants": {
+    "facing=north,wood=0": {
+      "model": "bsfdcompat:block/blue_skies_cutting_board"
+    },
+    "facing=east,wood=0": {
+      "model": "bsfdcompat:block/blue_skies_cutting_board",
+      "y": 90
+    },
+    "facing=south,wood=0": {
+      "model": "bsfdcompat:block/blue_skies_cutting_board",
+      "y": 180
+    },
+    "facing=west,wood=0": {
+      "model": "bsfdcompat:block/blue_skies_cutting_board",
+      "y": 270
+    },
+    "facing=north,wood=1": {
+      "model": "bsfdcompat:block/cutting_board/starlit"
+    },
+    "facing=east,wood=1": {
+      "model": "bsfdcompat:block/cutting_board/starlit",
+      "y": 90
+    },
+    "facing=south,wood=1": {
+      "model": "bsfdcompat:block/cutting_board/starlit",
+      "y": 180
+    },
+    "facing=west,wood=1": {
+      "model": "bsfdcompat:block/cutting_board/starlit",
+      "y": 270
+    },
+    "facing=north,wood=2": {
+      "model": "bsfdcompat:block/cutting_board/frostbright"
+    },
+    "facing=east,wood=2": {
+      "model": "bsfdcompat:block/cutting_board/frostbright",
+      "y": 90
+    },
+    "facing=south,wood=2": {
+      "model": "bsfdcompat:block/cutting_board/frostbright",
+      "y": 180
+    },
+    "facing=west,wood=2": {
+      "model": "bsfdcompat:block/cutting_board/frostbright",
+      "y": 270
+    },
+    "facing=north,wood=3": {
+      "model": "bsfdcompat:block/cutting_board/lunar"
+    },
+    "facing=east,wood=3": {
+      "model": "bsfdcompat:block/cutting_board/lunar",
+      "y": 90
+    },
+    "facing=south,wood=3": {
+      "model": "bsfdcompat:block/cutting_board/lunar",
+      "y": 180
+    },
+    "facing=west,wood=3": {
+      "model": "bsfdcompat:block/cutting_board/lunar",
+      "y": 270
+    },
+    "facing=north,wood=4": {
+      "model": "bsfdcompat:block/cutting_board/dusk"
+    },
+    "facing=east,wood=4": {
+      "model": "bsfdcompat:block/cutting_board/dusk",
+      "y": 90
+    },
+    "facing=south,wood=4": {
+      "model": "bsfdcompat:block/cutting_board/dusk",
+      "y": 180
+    },
+    "facing=west,wood=4": {
+      "model": "bsfdcompat:block/cutting_board/dusk",
+      "y": 270
+    },
+    "facing=north,wood=5": {
+      "model": "bsfdcompat:block/cutting_board/maple"
+    },
+    "facing=east,wood=5": {
+      "model": "bsfdcompat:block/cutting_board/maple",
+      "y": 90
+    },
+    "facing=south,wood=5": {
+      "model": "bsfdcompat:block/cutting_board/maple",
+      "y": 180
+    },
+    "facing=west,wood=5": {
+      "model": "bsfdcompat:block/cutting_board/maple",
+      "y": 270
+    },
+    "facing=north,wood=6": {
+      "model": "bsfdcompat:block/cutting_board/comet"
+    },
+    "facing=east,wood=6": {
+      "model": "bsfdcompat:block/cutting_board/comet",
+      "y": 90
+    },
+    "facing=south,wood=6": {
+      "model": "bsfdcompat:block/cutting_board/comet",
+      "y": 180
+    },
+    "facing=west,wood=6": {
+      "model": "bsfdcompat:block/cutting_board/comet",
+      "y": 270
+    }
+  }
+}

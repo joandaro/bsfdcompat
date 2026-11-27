@@ -7,7 +7,8 @@
     "BlueSkiesPlayerHooksMixin",
     "BlueSkiesEntityHooksMixin",
     "BlueSkiesBanefulMushroomMixin",
-    "BlueSkiesSaplingVillageMixin"
+    "BlueSkiesSaplingVillageMixin",
+    "BlueSkiesShadeMonitorFoodMixin"
   ],
   "injectors": {
     "defaultRequire": 1

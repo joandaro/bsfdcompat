@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "bsfdcompat:mixed_cutting_board",
   "category": "misc",
   "key": {
     "#": {

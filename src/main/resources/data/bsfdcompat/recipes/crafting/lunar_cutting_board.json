@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "bsfdcompat:wood_cutting_board",
+  "pattern": [
+    "/##",
+    "/##"
+  ],
+  "key": {
+    "#": {
+      "item": "blue_skies:lunar_planks"
+    },
+    "/": {
+      "item": "blue_skies:lunar_stick"
+    }
+  },
+  "result": {
+    "item": "bsfdcompat:blue_skies_cutting_board",
+    "count": 1,
+    "nbt": "{\"Wood\":\"blue_skies:lunar_planks\"}"
+  },
+  "show_notification": true
+}

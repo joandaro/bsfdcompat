@@ -7,6 +7,10 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import vectorwing.farmersdelight.common.item.ConsumableItem;
+import com.jos.bsfdcompat.registry.FoodItems;
+import com.legacy.blue_skies.registries.SkiesEffects;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
 
 /** The adaptation effect allows only this mod's food to be eaten at full hunger. */
 public final class AdaptationFoodItem extends ConsumableItem {
@@ -22,6 +26,19 @@ public final class AdaptationFoodItem extends ConsumableItem {
             return InteractionResultHolder.consume(stack);
         }
         return super.use(level, player, hand);
+    }
+
+    @Override
+    public ItemStack finishUsingItem(ItemStack stack, Level level,
+                                     LivingEntity consumer) {
+        if (!level.isClientSide
+                && stack.is(FoodItems.BLACK_BREWBERRY_GUMMIES.get())) {
+            consumer.removeEffect(MobEffects.POISON);
+            consumer.removeEffect(MobEffects.WITHER);
+            consumer.removeEffect(SkiesEffects.DEADLY_VENOM);
+        }
+
+        return super.finishUsingItem(stack, level, consumer);
     }
 
 }

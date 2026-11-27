@@ -1,0 +1,41 @@
+{
+  "parent": "bsfdcompat:block/blue_skies_cutting_board",
+  "overrides": [
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 1
+      },
+      "model": "bsfdcompat:item/cutting_board/starlit"
+    },
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 2
+      },
+      "model": "bsfdcompat:item/cutting_board/frostbright"
+    },
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 3
+      },
+      "model": "bsfdcompat:item/cutting_board/lunar"
+    },
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 4
+      },
+      "model": "bsfdcompat:item/cutting_board/dusk"
+    },
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 5
+      },
+      "model": "bsfdcompat:item/cutting_board/maple"
+    },
+    {
+      "predicate": {
+        "bsfdcompat:board_wood": 6
+      },
+      "model": "bsfdcompat:item/cutting_board/comet"
+    }
+  ]
+}

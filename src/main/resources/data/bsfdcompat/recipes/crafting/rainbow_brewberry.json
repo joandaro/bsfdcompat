@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "blue_skies:brewberry"
+    },
+    {
+      "item": "blue_skies:pink_brewberry"
+    },
+    {
+      "item": "blue_skies:black_brewberry"
+    },
+    {
+      "item": "blue_skies:comet_berries"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    },
+    {
+      "item": "blue_skies:falsite_nugget"
+    }
+  ],
+  "result": {
+    "item": "bsfdcompat:rainbow_brewberry",
+    "count": 1
+  }
+}

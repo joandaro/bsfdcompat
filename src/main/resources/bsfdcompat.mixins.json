@@ -8,7 +8,8 @@
     "BlueSkiesEntityHooksMixin",
     "BlueSkiesBanefulMushroomMixin",
     "BlueSkiesSaplingVillageMixin",
-    "BlueSkiesShadeMonitorFoodMixin"
+    "BlueSkiesShadeMonitorFoodMixin",
+    "BlueSkiesReindeerInteractionMixin"
   ],
   "injectors": {
     "defaultRequire": 1

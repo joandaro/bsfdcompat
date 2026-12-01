@@ -30,7 +30,7 @@ public final class PortableFeastItem extends BlockItem {
         }
         tooltip.add(Component.translatable("tooltip.bsfdcompat.feast.servings", remaining,
                 feast.getMaxServings()).withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.bsfdcompat.feast.controls").withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.translatable("tooltip.bsfdcompat.feast.bowl").withStyle(ChatFormatting.DARK_GRAY));
+        //tooltip.add(Component.translatable("tooltip.bsfdcompat.feast.controls").withStyle(ChatFormatting.DARK_GRAY));
+        //tooltip.add(Component.translatable("tooltip.bsfdcompat.feast.bowl").withStyle(ChatFormatting.DARK_GRAY));
     }
 }

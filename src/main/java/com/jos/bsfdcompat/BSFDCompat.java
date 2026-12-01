@@ -46,7 +46,11 @@ public final class BSFDCompat {
         CuttingBoardRegistry.ITEMS.register(modEventBus);
         CuttingBoardRegistry.BLOCK_ENTITIES.register(modEventBus);
         CuttingBoardRegistry.RECIPE_SERIALIZERS.register(modEventBus);
+        StoveRegistry.BLOCKS.register(modEventBus);
+        StoveRegistry.ITEMS.register(modEventBus);
+        StoveRegistry.BLOCK_ENTITIES.register(modEventBus);
 
+        modEventBus.addListener(StoveRegistry::addCreativeTabContents);
         modEventBus.addListener(CuttingBoardRegistry::addCreativeTabContents);
         modEventBus.addListener(SoilRegistry::addCreativeTabContents);
         modEventBus.addListener(RawCuts::addCreativeTabContents);

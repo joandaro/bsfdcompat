@@ -3,7 +3,7 @@
   "container": {
     "item": "minecraft:bowl"
   },
-  "cookingtime": 400,
+  "cookingtime": 1800,
   "experience": 1.0,
   "ingredients": [
     {
@@ -15,7 +15,7 @@
   ],
   "recipe_book_tab": "meals",
   "result": {
-    "item": "bsfdcompat:blue_mushroom_stew",
+    "item": "bsfdcompat:detoxified_blue_mushroom_stew",
     "count": 1
   }
 }

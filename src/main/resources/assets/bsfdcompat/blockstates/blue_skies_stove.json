@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "everdawn=false,facing=north,lit=false": {
+      "model": "bsfdcompat:block/stove/turquoise/stove"
+    },
+    "everdawn=false,facing=north,lit=true": {
+      "model": "bsfdcompat:block/stove/turquoise/stove_on"
+    },
+    "everdawn=false,facing=east,lit=false": {
+      "model": "bsfdcompat:block/stove/turquoise/stove",
+      "y": 90
+    },
+    "everdawn=false,facing=east,lit=true": {
+      "model": "bsfdcompat:block/stove/turquoise/stove_on",
+      "y": 90
+    },
+    "everdawn=false,facing=south,lit=false": {
+      "model": "bsfdcompat:block/stove/turquoise/stove",
+      "y": 180
+    },
+    "everdawn=false,facing=south,lit=true": {
+      "model": "bsfdcompat:block/stove/turquoise/stove_on",
+      "y": 180
+    },
+    "everdawn=false,facing=west,lit=false": {
+      "model": "bsfdcompat:block/stove/turquoise/stove",
+      "y": 270
+    },
+    "everdawn=false,facing=west,lit=true": {
+      "model": "bsfdcompat:block/stove/turquoise/stove_on",
+      "y": 270
+    },
+    "everdawn=true,facing=north,lit=false": {
+      "model": "bsfdcompat:block/stove/lunar/stove"
+    },
+    "everdawn=true,facing=north,lit=true": {
+      "model": "bsfdcompat:block/stove/lunar/stove_on"
+    },
+    "everdawn=true,facing=east,lit=false": {
+      "model": "bsfdcompat:block/stove/lunar/stove",
+      "y": 90
+    },
+    "everdawn=true,facing=east,lit=true": {
+      "model": "bsfdcompat:block/stove/lunar/stove_on",
+      "y": 90
+    },
+    "everdawn=true,facing=south,lit=false": {
+      "model": "bsfdcompat:block/stove/lunar/stove",
+      "y": 180
+    },
+    "everdawn=true,facing=south,lit=true": {
+      "model": "bsfdcompat:block/stove/lunar/stove_on",
+      "y": 180
+    },
+    "everdawn=true,facing=west,lit=false": {
+      "model": "bsfdcompat:block/stove/lunar/stove",
+      "y": 270
+    },
+    "everdawn=true,facing=west,lit=true": {
+      "model": "bsfdcompat:block/stove/lunar/stove_on",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "bsfdcompat:block/stove/lunar/stove_bottom",
+    "front": "bsfdcompat:block/stove/lunar/stove_front_on",
+    "side": "bsfdcompat:block/stove/lunar/stove_side",
+    "top": "bsfdcompat:block/stove/lunar/stove_top_on"
+  }
+}

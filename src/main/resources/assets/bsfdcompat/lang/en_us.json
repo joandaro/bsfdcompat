@@ -43,13 +43,14 @@
   "item.bsfdcompat.cooked_carabeef_cuts": "Cooked Carabeef Cuts",
   "item.bsfdcompat.cooked_venison_cuts": "Cooked Venison Cuts",
   "item.bsfdcompat.cooked_monitor_tail_cuts": "Cooked Monitor Tail Cuts",
+  "item.bsfdcompat.buffalo_milk": "Buffalo Milk",
   "item.bsfdcompat.aquite_knife": "Aquite Knife",
   "item.bsfdcompat.pyrope_knife": "Pyrope Knife",
   "item.bsfdcompat.diopside_knife": "Diopside Knife",
   "item.bsfdcompat.charoite_knife": "Charoite Knife",
   "item.bsfdcompat.horizonite_knife": "Horizonite Knife",
   "block.bsfdcompat.blue_skies_cooking_pot": "Ventium Cooking Pot",
-  "container.bsfdcompat.blue_skies_cooking_pot": "Ventium Cooking Pot",
+  "container.bsfdcompat.blue_skies_cooking_pot": "Ventium Pot",
   "effect.bsfdcompat.sky_adaptation": "Sky's Nourishment",
   "effect.bsfdcompat.sky_adaptation.desc": "You're infused with raw energy of the Skies!",
   "block.bsfdcompat.snowcap_mushroom_colony": "Snowcap Mushroom Colony",
@@ -75,5 +76,8 @@
   "block.bsfdcompat.turquoise_rich_soil_farmland": "Turquoise Rich Soil Farmland",
   "block.bsfdcompat.blue_skies_rich_soil": "Azure Rich Soil",
   "block.bsfdcompat.blue_skies_rich_soil_farmland": "Azure Rich Soil Farmland",
-  "block.bsfdcompat.blue_skies_cutting_board": "Cutting Board"
+  "block.bsfdcompat.blue_skies_cutting_board": "Cutting Board",
+  "block.bsfdcompat.blue_skies_stove": "Stove",
+  "block.bsfdcompat.turquoise_stove": "Turquoise Stove",
+  "block.bsfdcompat.lunar_stove": "Lunar Stove"
 }

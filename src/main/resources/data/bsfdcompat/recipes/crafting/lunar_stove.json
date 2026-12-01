@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "blue_skies:lunar_stonebrick"
+    },
+    "C": {
+      "item": "minecraft:campfire"
+    },
+    "i": {
+      "item": "blue_skies:ventium_ingot"
+    }
+  },
+  "pattern": [
+    "iii",
+    "B B",
+    "BCB"
+  ],
+  "result": {
+    "item": "bsfdcompat:blue_skies_stove",
+    "count": 1,
+    "nbt": "{\"BlockStateTag\":{\"everdawn\":\"true\"}}"
+  },
+  "show_notification": true,
+  "group": "bsfdcompat:stove"
+}

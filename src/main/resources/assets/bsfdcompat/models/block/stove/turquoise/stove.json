@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "bsfdcompat:block/stove/turquoise/stove_bottom",
+    "front": "bsfdcompat:block/stove/turquoise/stove_front",
+    "side": "bsfdcompat:block/stove/turquoise/stove_side",
+    "top": "bsfdcompat:block/stove/turquoise/stove_top"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "parent": "bsfdcompat:block/stove/turquoise/stove",
+  "overrides": [
+    {
+      "predicate": {
+        "bsfdcompat:stove_variant": 1.0
+      },
+      "model": "bsfdcompat:item/blue_skies_stove_lunar"
+    }
+  ]
+}

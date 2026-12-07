@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "structure_gel:grid_placement",
+    "allowed_near_spawn": false,
+    "frequency": 0.7,
+    "offset": 24,
+    "salt": 958495325,
+    "spacing": 25,
+    "structure": "bsfdcompat:igneous_bunker"
+  },
+  "structures": [
+    {
+      "structure": "bsfdcompat:igneous_bunker",
+      "weight": 1
+    }
+  ]
+}

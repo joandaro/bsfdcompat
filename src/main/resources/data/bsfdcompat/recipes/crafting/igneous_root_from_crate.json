@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bsfdcompat:igneous_root_crate"
+    }
+  ],
+  "result": {
+    "item": "bsfdcompat:igneous_root",
+    "count": 9
+  }
+}

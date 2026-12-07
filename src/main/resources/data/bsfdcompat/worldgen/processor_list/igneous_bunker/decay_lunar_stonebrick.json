@@ -1,0 +1,20 @@
+{
+  "processors": [
+    {
+      "chance": 0.1,
+      "change_to": {
+        "Name": "blue_skies:mossy_lunar_stonebrick"
+      },
+      "condition": "blue_skies:lunar_stonebrick",
+      "processor_type": "structure_gel:replace_block"
+    },
+    {
+      "chance": 0.2,
+      "change_to": {
+        "Name": "blue_skies:cracked_lunar_stonebrick"
+      },
+      "condition": "blue_skies:lunar_stonebrick",
+      "processor_type": "structure_gel:replace_block"
+    }
+  ]
+}

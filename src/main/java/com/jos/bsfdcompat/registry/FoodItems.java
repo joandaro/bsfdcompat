@@ -12,11 +12,19 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import com.legacy.blue_skies.items.BlackBrewberryItem;
+import com.jos.bsfdcompat.item.IgneousRootItem;
 
 public final class FoodItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, BSFDCompat.MODID);
 
+    public static final RegistryObject<Item> IGNEOUS_ROOT =
+            ITEMS.register("igneous_root", () -> new IgneousRootItem(
+                    CropRegistry.IGNEOUS_ROOTS.get(),
+                    new Item.Properties().food(new FoodProperties.Builder()
+                            .nutrition(3)
+                            .saturationMod(0.3F)
+                            .build())));
     public static final RegistryObject<Item> SOLNUT_BUTTER_TOAST = food("solnut_butter_toast", 6, 0.6F);
     public static final RegistryObject<Item> MIXED_NUT_COOKIE = snack("mixed_nut_cookie", 2, 0.4F);
     public static final RegistryObject<Item> MIXED_NUT_BRITTLE = snack("mixed_nut_brittle", 2, 0.6F);

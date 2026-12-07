@@ -69,6 +69,7 @@
   "block.bsfdcompat.scalefruit_crate": "Scalefruit Crate",
   "block.bsfdcompat.solnut_crate": "Solnut Crate",
   "block.bsfdcompat.winter_leaf_crate": "Winter Leaf Crate",
+  "block.bsfdcompat.igneous_root_crate": "Igneous Root Crate",
   "block.bsfdcompat.blue_skies_organic_compost": "Organic Compost",
   "block.bsfdcompat.lunar_rich_soil": "Lunar Rich Soil",
   "block.bsfdcompat.turquoise_rich_soil": "Turquoise Rich Soil",
@@ -79,5 +80,12 @@
   "block.bsfdcompat.blue_skies_cutting_board": "Cutting Board",
   "block.bsfdcompat.blue_skies_stove": "Stove",
   "block.bsfdcompat.turquoise_stove": "Turquoise Stove",
-  "block.bsfdcompat.lunar_stove": "Lunar Stove"
+  "block.bsfdcompat.lunar_stove": "Lunar Stove",
+  "block.bsfdcompat.igneous_root": "Igneous Root",
+  "item.bsfdcompat.shadow_upgrade_smithing_template": "Shadow Template",
+  "upgrade.bsfdcompat.shadow_upgrade": "Shadow Upgrade",
+  "item.bsfdcompat.smithing_template.shadow_upgrade.applies_to": "Diopside Armor",
+  "item.bsfdcompat.smithing_template.shadow_upgrade.ingredients": "Runic Arc",
+  "item.bsfdcompat.smithing_template.shadow_upgrade.base_slot_description": "Add Diopside Armor",
+  "item.bsfdcompat.smithing_template.shadow_upgrade.additions_slot_description": "Add Runic Arc"
 }

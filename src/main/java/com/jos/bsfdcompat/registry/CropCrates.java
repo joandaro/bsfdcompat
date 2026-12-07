@@ -23,6 +23,7 @@ public final class CropCrates {
     public static final RegistryObject<Block> SCALEFRUIT_CRATE = crate("scalefruit_crate");
     public static final RegistryObject<Block> SOLNUT_CRATE = crate("solnut_crate");
     public static final RegistryObject<Block> WINTER_LEAF_CRATE = crate("winter_leaf_crate");
+    public static final RegistryObject<Block> IGNEOUS_ROOT_CRATE = crate("igneous_root_crate");
 
     private CropCrates() {
     }

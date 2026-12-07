@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "bsfdcompat:shadow_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "blue_skies:diopside_boots"
+  },
+  "addition": {
+    "item": "blue_skies:runic_arc"
+  },
+  "result": {
+    "item": "blue_skies:shadow_boots"
+  }
+}

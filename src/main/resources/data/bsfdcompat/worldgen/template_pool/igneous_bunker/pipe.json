@@ -1,0 +1,15 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "structure_gel:gel_single_pool_element",
+        "location": "bsfdcompat:igneous_bunker/pipe",
+        "maintainWater": false,
+        "processors": "bsfdcompat:igneous_bunker/decay_lunar_stonebrick",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

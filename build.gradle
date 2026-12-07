@@ -82,6 +82,7 @@ dependencies {
 
     implementation fg.deobf('local:FarmersDelight-1.20.1:1.3.4')
     implementation fg.deobf('local:blue_skies-1.20.1:1.3.31')
+    implementation fg.deobf('local:structure_gel-1.20.1:2.16.2')
 }
 
 tasks.named('processResources', ProcessResources).configure {
@@ -118,5 +119,6 @@ tasks.named('jar', Jar).configure {
 }
 
 tasks.withType(JavaCompile).configureEach {
+    options.compilerArgs += ['-Xlint:-deprecation', '-Xlint:-removal']
     options.encoding = 'UTF-8'
 }

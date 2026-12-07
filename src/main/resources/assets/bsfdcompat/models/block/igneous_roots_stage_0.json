@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "bsfdcompat:block/igneous_roots_stage_0"
+  }
+}

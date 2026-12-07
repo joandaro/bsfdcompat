@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "blue_skies:charoite"
+    },
+    "C": {
+      "item": "blue_skies:lunar_stone"
+    },
+    "S": {
+      "item": "bsfdcompat:shadow_upgrade_smithing_template"
+    }
+  },
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "item": "bsfdcompat:shadow_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

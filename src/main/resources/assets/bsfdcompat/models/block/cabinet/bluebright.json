@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "bsfdcompat:block/cabinet/bluebright_front",
+    "side": "bsfdcompat:block/cabinet/bluebright_side",
+    "top": "bsfdcompat:block/cabinet/bluebright_top"
+  }
+}

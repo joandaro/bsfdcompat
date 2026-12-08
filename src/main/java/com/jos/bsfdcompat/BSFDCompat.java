@@ -51,7 +51,11 @@ public final class BSFDCompat {
         StoveRegistry.BLOCK_ENTITIES.register(modEventBus);
         CropRegistry.BLOCKS.register(modEventBus);
         TemplateRegistry.ITEMS.register(modEventBus);
+        CabinetRegistry.BLOCKS.register(modEventBus);
+        CabinetRegistry.ITEMS.register(modEventBus);
+        CabinetRegistry.BLOCK_ENTITIES.register(modEventBus);
 
+        modEventBus.addListener(CabinetRegistry::addCreativeTabContents);
         modEventBus.addListener(TemplateRegistry::addCreativeTabContents);
         modEventBus.addListener(StoveRegistry::addCreativeTabContents);
         modEventBus.addListener(CuttingBoardRegistry::addCreativeTabContents);

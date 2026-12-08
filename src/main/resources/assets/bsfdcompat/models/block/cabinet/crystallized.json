@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "bsfdcompat:block/cabinet/crystallized_front",
+    "side": "bsfdcompat:block/cabinet/crystallized_side",
+    "top": "bsfdcompat:block/cabinet/crystallized_top"
+  },
+  "render_type": "minecraft:translucent"
+}

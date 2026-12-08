@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "bsfdcompat:bluebright_cabinet",
+    "bsfdcompat:starlit_cabinet",
+    "bsfdcompat:frostbright_cabinet",
+    "bsfdcompat:lunar_cabinet",
+    "bsfdcompat:dusk_cabinet",
+    "bsfdcompat:maple_cabinet",
+    "bsfdcompat:comet_cabinet"
+  ]
+}

@@ -32,7 +32,6 @@ import net.minecraftforge.registries.RegisterEvent;
 public final class IgneousBunker {
     public static final ResourceLocation ID = new ResourceLocation(BSFDCompat.MODID, "igneous_bunker");
 
-    // TODO: Replace this test mob when the bunker mob list is decided.
     private static final float RARE_CHEST_CHANCE = 0.25F;
     private static final ResourceLocation COMMON_LOOT =
             new ResourceLocation(BSFDCompat.MODID, "chests/igneous_bunker/common");

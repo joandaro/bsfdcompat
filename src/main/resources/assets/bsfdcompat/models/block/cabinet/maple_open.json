@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "bsfdcompat:block/cabinet/maple_front_open",
+    "side": "bsfdcompat:block/cabinet/maple_side",
+    "top": "bsfdcompat:block/cabinet/maple_top"
+  }
+}

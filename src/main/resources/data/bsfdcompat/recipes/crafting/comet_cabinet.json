@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "fd_cabinet",
+  "key": {
+    "D": {
+      "item": "blue_skies:comet_trapdoor"
+    },
+    "_": {
+      "item": "blue_skies:comet_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "item": "bsfdcompat:comet_cabinet"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "fd_cabinet",
+  "key": {
+    "D": {
+      "item": "blue_skies:dusk_trapdoor"
+    },
+    "_": {
+      "item": "blue_skies:dusk_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "item": "bsfdcompat:dusk_cabinet"
+  },
+  "show_notification": true
+}

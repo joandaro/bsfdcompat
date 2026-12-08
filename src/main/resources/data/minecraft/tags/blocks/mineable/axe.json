@@ -8,6 +8,13 @@
     "bsfdcompat:solnut_crate",
     "bsfdcompat:winter_leaf_crate",
     "bsfdcompat:blue_skies_cutting_board",
-    "bsfdcompat:igneous_root_crate"
+    "bsfdcompat:igneous_root_crate",
+    "bsfdcompat:bluebright_cabinet",
+    "bsfdcompat:starlit_cabinet",
+    "bsfdcompat:frostbright_cabinet",
+    "bsfdcompat:lunar_cabinet",
+    "bsfdcompat:dusk_cabinet",
+    "bsfdcompat:maple_cabinet",
+    "bsfdcompat:comet_cabinet"
   ]
 }

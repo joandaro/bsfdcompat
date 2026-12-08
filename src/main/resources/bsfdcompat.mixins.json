@@ -10,7 +10,8 @@
     "BlueSkiesSaplingVillageMixin",
     "BlueSkiesShadeMonitorFoodMixin",
     "BlueSkiesReindeerInteractionMixin",
-    "BlueSkiesReindeerFeedingResultMixin"
+    "BlueSkiesReindeerFeedingResultMixin",
+    "BlueSkiesRunicAlchemyMixin"
   ],
   "injectors": {
     "defaultRequire": 1

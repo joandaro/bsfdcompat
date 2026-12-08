@@ -1,0 +1,4 @@
+{
+  "parent": "bsfdcompat:block/cabinet/crystallized",
+  "render_type": "minecraft:translucent"
+}

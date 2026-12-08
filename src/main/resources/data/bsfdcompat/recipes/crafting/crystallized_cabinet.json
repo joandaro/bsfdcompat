@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "fd_cabinet",
+  "key": {
+    "D": {
+      "item": "blue_skies:crystallized_trapdoor"
+    },
+    "_": {
+      "item": "blue_skies:crystallized_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "item": "bsfdcompat:crystallized_cabinet"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "blue_skies:catylist",
+  "catylists": [
+    "minecraft:air"
+  ],
+  "inputs": [
+    "blue_skies:ethereal_arc",
+    "blue_skies:dusk_arc",
+    "blue_skies:nature_arc",
+    "blue_skies:poison_arc",
+    "blue_skies:aquatic_arc",
+    "blue_skies:life_arc"
+  ],
+  "results": [
+    "blue_skies:runic_arc"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "fd_cabinet",
+  "key": {
+    "D": {
+      "item": "blue_skies:lunar_trapdoor"
+    },
+    "_": {
+      "item": "blue_skies:lunar_slab"
+    }
+  },
+  "pattern": [
+    "___",
+    "D D",
+    "___"
+  ],
+  "result": {
+    "item": "bsfdcompat:lunar_cabinet"
+  },
+  "show_notification": true
+}

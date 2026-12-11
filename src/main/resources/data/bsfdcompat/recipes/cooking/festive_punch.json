@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "tag": "forge:jam"
+    },
+    {
+      "tag": "forge:wine"
+    },
+    {
+      "tag": "forge:berries"
+    },
+    {
+      "tag": "forge:nuts"
+    }
+  ],
+  "result": {
+    "item": "bsfdcompat:festive_punch",
+    "count": 1
+  },
+  "container": {
+    "item": "minecraft:glass_bottle"
+  },
+  "cookingtime": 400,
+  "experience": 0.5,
+  "recipe_book_tab": "drinks"
+}

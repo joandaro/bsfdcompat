@@ -5,7 +5,7 @@
       "tag": "forge:dough/wheat"
     },
     {
-      "item": "blue_skies:crescent_fruit"
+      "item": "bsfdcompat:crescent_fruit_jam"
     },
     {
       "tag": "forge:milk"
@@ -16,7 +16,7 @@
   ],
   "result": {
     "item": "bsfdcompat:crescent_fruit_bread",
-    "count": 1
+    "count": 2
   },
   "cookingtime": 400,
   "experience": 0.35,

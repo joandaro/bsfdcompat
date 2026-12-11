@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "tag": "forge:wine"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "tag": "forge:vegetables"
+    },
+    {
+      "tag": "forge:vegetables"
+    }
+  ],
+  "result": {
+    "item": "bsfdcompat:carabeef_stuffed_scalefruit",
+    "count": 3
+  },
+  "container": {
+    "item": "blue_skies:scalefruit"
+  },
+  "cookingtime": 1600,
+  "experience": 1.0,
+  "recipe_book_tab": "meals"
+}

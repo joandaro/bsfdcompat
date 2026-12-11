@@ -13,6 +13,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import com.legacy.blue_skies.items.BlackBrewberryItem;
 import com.jos.bsfdcompat.item.IgneousRootItem;
+import vectorwing.farmersdelight.common.item.DrinkableItem;
 
 public final class FoodItems {
     public static final DeferredRegister<Item> ITEMS =
@@ -64,8 +65,7 @@ public final class FoodItems {
                             .build())
                     .craftRemainder(Items.BOWL)
                     .stacksTo(16)));
-    public static final RegistryObject<Item> DETOXIFIED_BLUE_MUSHROOM_STEW =
-            meal("detoxified_blue_mushroom_stew", 6, 0.6F, 180);
+    public static final RegistryObject<Item> DETOXIFIED_BLUE_MUSHROOM_STEW = meal("detoxified_blue_mushroom_stew", 6, 0.6F, 180);
     public static final RegistryObject<Item> SEAS_AND_SKIES_BURGER = food("seas_and_skies_burger", 10, 0.8F);
     public static final RegistryObject<Item> BRIGHT_DUMPLING = food("bright_dumpling", 5, 0.6F);
     public static final RegistryObject<Item> DAWN_ONIGIRI = food("dawn_onigiri", 7, 0.7F);
@@ -77,6 +77,30 @@ public final class FoodItems {
     public static final RegistryObject<Item> FIERY_BEAN_CHILI = meal("fiery_bean_chili", 10, 0.8F, 180);
     public static final RegistryObject<Item> SNOWCAP_MUSHROOM_RISOTTO = meal("snowcap_mushroom_risotto", 8, 0.7F, 180);
     public static final RegistryObject<Item> PINE_FRUIT_CRUMBLE = food("pine_fruit_crumble", 5, 0.6F);
+    public static final RegistryObject<Item> BERRY_BREW = drink("berry_brew", 2, 0.1F);
+    public static final RegistryObject<Item> CARABEEF_STUFFED_SCALEFRUIT =
+            ITEMS.register("carabeef_stuffed_scalefruit", () -> new AdaptationFoodItem(
+                    new Item.Properties()
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(10)
+                                    .saturationMod(0.8F)
+                                    .build())
+                            .stacksTo(16)));
+    public static final RegistryObject<Item> BREWBERRY_JAM = jam("brewberry_jam", 4, 0.3F);
+    public static final RegistryObject<Item> CRESCENT_FRUIT_JAM = jam("crescent_fruit_jam", 4, 0.3F);
+    public static final RegistryObject<Item> FESTIVE_PUNCH =
+            ITEMS.register("festive_punch", () -> new DrinkableItem(
+                    new Item.Properties()
+                            .food(new FoodProperties.Builder()
+                                    .nutrition(6)
+                                    .saturationMod(0.6F)
+                                    .alwaysEat()
+                                    .effect(() -> new MobEffectInstance(
+                                            MobEffects.REGENERATION,
+                                            30 * 20, 0), 1.0F)
+                                    .build())
+                            .craftRemainder(Items.GLASS_BOTTLE)
+                            .stacksTo(16)));
 
     private FoodItems() {
     }
@@ -91,6 +115,27 @@ public final class FoodItems {
 
     private static RegistryObject<Item> snack(String name, int nutrition, float saturation) {
         return food(name, nutrition, saturation, 0, true, false);
+    }
+
+    private static RegistryObject<Item> drink(String name, int nutrition, float saturation) {
+        return ITEMS.register(name, () -> new DrinkableItem(new Item.Properties()
+                .food(new FoodProperties.Builder()
+                        .nutrition(nutrition)
+                        .saturationMod(saturation)
+                        .alwaysEat()
+                        .build())
+                .craftRemainder(Items.GLASS_BOTTLE)
+                .stacksTo(16)));
+    }
+
+    private static RegistryObject<Item> jam(String name, int nutrition, float saturation) {
+        return ITEMS.register(name, () -> new AdaptationFoodItem(new Item.Properties()
+                .food(new FoodProperties.Builder()
+                        .nutrition(nutrition)
+                        .saturationMod(saturation)
+                        .build())
+                .craftRemainder(Items.GLASS_BOTTLE)
+                .stacksTo(16)));
     }
 
     private static RegistryObject<Item> food(String name, int nutrition, float saturation,

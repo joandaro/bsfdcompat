@@ -1,0 +1,92 @@
+{
+  "render_type": "minecraft:translucent",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "bsfdcompat:block/glass_display_glass",
+    "glass": "bsfdcompat:block/glass_display_glass",
+    "liquid": "bsfdcompat:block/glass_display_liquid"
+  },
+  "texture_size": [
+    32,
+    32
+  ],
+  "elements": [
+    {
+      "name": "cup_4_lid",
+      "from": [
+        9.5,
+        5.0,
+        8.0
+      ],
+      "to": [
+        12.0,
+        5.5,
+        10.5
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            13.0,
+            6.5,
+            15.5,
+            9.0
+          ],
+          "texture": "#glass"
+        },
+        "down": {
+          "uv": [
+            13.0,
+            6.5,
+            15.5,
+            9.0
+          ],
+          "texture": "#glass"
+        },
+        "north": {
+          "uv": [
+            13.0,
+            6.0,
+            15.5,
+            6.5
+          ],
+          "texture": "#glass",
+          "rotation": 180
+        },
+        "east": {
+          "uv": [
+            15.5,
+            6.5,
+            16.0,
+            9.0
+          ],
+          "texture": "#glass",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            9.0,
+            15.5,
+            9.5
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            6.5,
+            13.0,
+            9.0
+          ],
+          "texture": "#glass",
+          "rotation": 270
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    }
+  ]
+}

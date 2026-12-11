@@ -12,7 +12,7 @@ import com.legacy.blue_skies.registries.SkiesEffects;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 
-/** The adaptation effect allows only this mod's food to be eaten at full hunger. */
+/** we need to rename this file at some point */
 public final class AdaptationFoodItem extends ConsumableItem {
     public AdaptationFoodItem(Properties properties) {
         super(properties);
@@ -41,4 +41,12 @@ public final class AdaptationFoodItem extends ConsumableItem {
         return super.finishUsingItem(stack, level, consumer);
     }
 
+    @Override
+    public int getUseDuration(ItemStack stack) {
+        if (stack.is(FoodItems.BREWBERRY_JAM.get())
+                || stack.is(FoodItems.CRESCENT_FRUIT_JAM.get())) {
+            return 40;
+        }
+        return super.getUseDuration(stack);
+    }
 }

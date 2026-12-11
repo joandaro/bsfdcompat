@@ -101,5 +101,6 @@
   "item.bsfdcompat.smithing_template.shadow_upgrade.applies_to": "Diopside Armor",
   "item.bsfdcompat.smithing_template.shadow_upgrade.ingredients": "Runic Arc",
   "item.bsfdcompat.smithing_template.shadow_upgrade.base_slot_description": "Add Diopside Armor",
-  "item.bsfdcompat.smithing_template.shadow_upgrade.additions_slot_description": "Add Runic Arc"
+  "item.bsfdcompat.smithing_template.shadow_upgrade.additions_slot_description": "Add Runic Arc",
+  "block.bsfdcompat.glass_display": "Drink Display"
 }

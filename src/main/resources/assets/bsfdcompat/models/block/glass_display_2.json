@@ -1,0 +1,897 @@
+{
+  "render_type": "minecraft:translucent",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "bsfdcompat:block/glass_display_glass",
+    "glass": "bsfdcompat:block/glass_display_glass",
+    "liquid": "bsfdcompat:block/glass_display_liquid"
+  },
+  "elements": [
+    {
+      "from": [
+        4.25,
+        0,
+        5.75
+      ],
+      "to": [
+        8.25,
+        0.5,
+        9.75
+      ],
+      "shade": true,
+      "faces": {
+        "down": {
+          "uv": [
+            0.0,
+            11.5,
+            4.0,
+            15.5
+          ],
+          "texture": "#glass"
+        },
+        "north": {
+          "uv": [
+            0.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "texture": "#glass"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            6.0,
+            4.0,
+            6.5
+          ],
+          "texture": "#glass"
+        }
+      },
+      "name": "cup_1_base",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        4.25,
+        0.5,
+        5.75
+      ],
+      "to": [
+        8.25,
+        6,
+        6.25
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            0.5,
+            4.0,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            0.5,
+            0.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            0.5,
+            4.0,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            1.0,
+            4.0,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 180
+        }
+      },
+      "name": "cup_1_north_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        4.25,
+        0.5,
+        9.25
+      ],
+      "to": [
+        8.25,
+        6,
+        9.75
+      ],
+      "shade": true,
+      "faces": {
+        "south": {
+          "uv": [
+            0.0,
+            0.5,
+            4.0,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            3.5,
+            0.5,
+            4.0,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            0.5,
+            0.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            1.0,
+            4.0,
+            0.5
+          ],
+          "texture": "#glass"
+        }
+      },
+      "name": "cup_1_south_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        4.25,
+        0.5,
+        6.25
+      ],
+      "to": [
+        4.75,
+        6,
+        9.25
+      ],
+      "shade": true,
+      "faces": {
+        "west": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            1.0,
+            3.5,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 90
+        }
+      },
+      "name": "cup_1_west_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        7.75,
+        0.5,
+        6.25
+      ],
+      "to": [
+        8.25,
+        6,
+        9.25
+      ],
+      "shade": true,
+      "faces": {
+        "west": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            1.0,
+            3.5,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 270
+        }
+      },
+      "name": "cup_1_east_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        4.7,
+        0.45,
+        6.2
+      ],
+      "to": [
+        7.8,
+        4.5,
+        9.3
+      ],
+      "shade": false,
+      "faces": {
+        "down": {
+          "uv": [
+            0.0,
+            11.5,
+            3.1,
+            14.6
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0.0,
+            7.0,
+            3.1,
+            10.1
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            0.0,
+            0.5,
+            3.1,
+            4.55
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0.0,
+            0.5,
+            3.1,
+            4.55
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            0.0,
+            0.5,
+            3.1,
+            4.55
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0.0,
+            0.5,
+            3.1,
+            4.55
+          ],
+          "texture": "#liquid",
+          "tintindex": 0
+        }
+      },
+      "name": "cup_1_contents",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_1_inner_floor",
+      "from": [
+        4.75,
+        0.5,
+        6.25
+      ],
+      "to": [
+        7.75,
+        0.5,
+        9.25
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            0.5,
+            12.0,
+            3.5,
+            15.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_1_north_inner_face",
+      "from": [
+        4.75,
+        0.5,
+        6.25
+      ],
+      "to": [
+        7.75,
+        6,
+        6.25
+      ],
+      "shade": true,
+      "faces": {
+        "south": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_1_south_inner_face",
+      "from": [
+        4.75,
+        0.5,
+        9.25
+      ],
+      "to": [
+        7.75,
+        6,
+        9.25
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            0.5,
+            3.5,
+            6.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        8.75,
+        0,
+        7
+      ],
+      "to": [
+        11.75,
+        0.5,
+        10
+      ],
+      "shade": true,
+      "faces": {
+        "down": {
+          "uv": [
+            4.5,
+            11.5,
+            7.5,
+            14.5
+          ],
+          "texture": "#glass"
+        },
+        "north": {
+          "uv": [
+            4.5,
+            7.0,
+            7.5,
+            7.5
+          ],
+          "texture": "#glass"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            7.0,
+            7.5,
+            7.5
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            7.0,
+            7.5,
+            7.5
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            7.0,
+            7.5,
+            7.5
+          ],
+          "texture": "#glass"
+        }
+      },
+      "name": "cup_2_base",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        8.75,
+        0.5,
+        7
+      ],
+      "to": [
+        11.75,
+        7,
+        7.5
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            0.5,
+            7.5,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            0.5,
+            5.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            0.5,
+            7.5,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            1.0,
+            7.5,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 180
+        }
+      },
+      "name": "cup_2_north_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        8.75,
+        0.5,
+        9.5
+      ],
+      "to": [
+        11.75,
+        7,
+        10
+      ],
+      "shade": true,
+      "faces": {
+        "south": {
+          "uv": [
+            4.5,
+            0.5,
+            7.5,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            0.5,
+            7.5,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            0.5,
+            5.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            4.5,
+            1.0,
+            7.5,
+            0.5
+          ],
+          "texture": "#glass"
+        }
+      },
+      "name": "cup_2_south_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        8.75,
+        0.5,
+        7.5
+      ],
+      "to": [
+        9.25,
+        7,
+        9.5
+      ],
+      "shade": true,
+      "faces": {
+        "west": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            5.0,
+            1.0,
+            7.0,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 90
+        }
+      },
+      "name": "cup_2_west_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        11.25,
+        0.5,
+        7.5
+      ],
+      "to": [
+        11.75,
+        7,
+        9.5
+      ],
+      "shade": true,
+      "faces": {
+        "west": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            5.0,
+            1.0,
+            7.0,
+            0.5
+          ],
+          "texture": "#glass",
+          "rotation": 270
+        }
+      },
+      "name": "cup_2_east_wall",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "from": [
+        9.2,
+        0.45,
+        7.45
+      ],
+      "to": [
+        11.3,
+        5.25,
+        9.55
+      ],
+      "shade": false,
+      "faces": {
+        "down": {
+          "uv": [
+            4.5,
+            11.5,
+            6.6,
+            13.6
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "up": {
+          "uv": [
+            4.5,
+            8.0,
+            6.6,
+            10.1
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "north": {
+          "uv": [
+            4.5,
+            0.5,
+            6.6,
+            5.3
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "south": {
+          "uv": [
+            4.5,
+            0.5,
+            6.6,
+            5.3
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "west": {
+          "uv": [
+            4.5,
+            0.5,
+            6.6,
+            5.3
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        },
+        "east": {
+          "uv": [
+            4.5,
+            0.5,
+            6.6,
+            5.3
+          ],
+          "texture": "#liquid",
+          "tintindex": 1
+        }
+      },
+      "name": "cup_2_contents",
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_2_inner_floor",
+      "from": [
+        9.25,
+        0.5,
+        7.5
+      ],
+      "to": [
+        11.25,
+        0.5,
+        9.5
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "uv": [
+            5.0,
+            12.0,
+            7.0,
+            14.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_2_north_inner_face",
+      "from": [
+        9.25,
+        0.5,
+        7.5
+      ],
+      "to": [
+        11.25,
+        7,
+        7.5
+      ],
+      "shade": true,
+      "faces": {
+        "south": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    },
+    {
+      "name": "cup_2_south_inner_face",
+      "from": [
+        9.25,
+        0.5,
+        9.5
+      ],
+      "to": [
+        11.25,
+        7,
+        9.5
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            5.0,
+            0.5,
+            7.0,
+            7.0
+          ],
+          "texture": "#glass"
+        }
+      },
+      "forge_data": {
+        "block_light": 3,
+        "sky_light": 0
+      }
+    }
+  ],
+  "texture_size": [
+    32,
+    32
+  ]
+}

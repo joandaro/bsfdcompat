@@ -92,8 +92,8 @@ public final class FoodItems {
             ITEMS.register("festive_punch", () -> new DrinkableItem(
                     new Item.Properties()
                             .food(new FoodProperties.Builder()
-                                    .nutrition(6)
-                                    .saturationMod(0.6F)
+                                    .nutrition(4)
+                                    .saturationMod(1.6F)
                                     .alwaysEat()
                                     .effect(() -> new MobEffectInstance(
                                             MobEffects.REGENERATION,

@@ -54,7 +54,9 @@ public final class BSFDCompat {
         CabinetRegistry.BLOCKS.register(modEventBus);
         CabinetRegistry.ITEMS.register(modEventBus);
         CabinetRegistry.BLOCK_ENTITIES.register(modEventBus);
-
+        GlassDisplayRegistry.BLOCKS.register(modEventBus);
+        GlassDisplayRegistry.BLOCK_ENTITIES.register(modEventBus);
+        
         modEventBus.addListener(CabinetRegistry::addCreativeTabContents);
         modEventBus.addListener(TemplateRegistry::addCreativeTabContents);
         modEventBus.addListener(StoveRegistry::addCreativeTabContents);

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " II",
+    " II",
+    "F  "
+  ],
+  "key": {
+    "I": {
+      "item": "blue_skies:ventium_ingot"
+    },
+    "F": {
+      "item": "blue_skies:falsite_ingot"
+    }
+  },
+  "result": {
+    "item": "bsfdcompat:ventium_skillet",
+    "count": 1
+  },
+  "show_notification": true
+}

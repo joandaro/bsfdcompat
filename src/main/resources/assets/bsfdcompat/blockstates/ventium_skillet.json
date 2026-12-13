@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "bsfdcompat:block/ventium_skillet" },
+    "facing=east": { "model": "bsfdcompat:block/ventium_skillet", "y": 90 },
+    "facing=south": { "model": "bsfdcompat:block/ventium_skillet", "y": 180 },
+    "facing=west": { "model": "bsfdcompat:block/ventium_skillet", "y": 270 }
+  }
+}

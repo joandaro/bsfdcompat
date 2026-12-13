@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "facing=north,portions=8": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage0"
+    },
+    "facing=east,portions=8": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage0",
+      "y": 90
+    },
+    "facing=south,portions=8": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage0",
+      "y": 180
+    },
+    "facing=west,portions=8": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage0",
+      "y": 270
+    },
+    "facing=north,portions=7": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage1"
+    },
+    "facing=east,portions=7": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage1",
+      "y": 90
+    },
+    "facing=south,portions=7": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage1",
+      "y": 180
+    },
+    "facing=west,portions=7": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage1",
+      "y": 270
+    },
+    "facing=north,portions=6": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage2"
+    },
+    "facing=east,portions=6": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage2",
+      "y": 90
+    },
+    "facing=south,portions=6": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage2",
+      "y": 180
+    },
+    "facing=west,portions=6": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage2",
+      "y": 270
+    },
+    "facing=north,portions=5": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage3"
+    },
+    "facing=east,portions=5": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage3",
+      "y": 90
+    },
+    "facing=south,portions=5": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage3",
+      "y": 180
+    },
+    "facing=west,portions=5": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage3",
+      "y": 270
+    },
+    "facing=north,portions=4": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage4"
+    },
+    "facing=east,portions=4": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage4",
+      "y": 90
+    },
+    "facing=south,portions=4": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage4",
+      "y": 180
+    },
+    "facing=west,portions=4": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage4",
+      "y": 270
+    },
+    "facing=north,portions=3": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage5"
+    },
+    "facing=east,portions=3": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage5",
+      "y": 90
+    },
+    "facing=south,portions=3": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage5",
+      "y": 180
+    },
+    "facing=west,portions=3": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage5",
+      "y": 270
+    },
+    "facing=north,portions=2": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage6"
+    },
+    "facing=east,portions=2": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage6",
+      "y": 90
+    },
+    "facing=south,portions=2": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage6",
+      "y": 180
+    },
+    "facing=west,portions=2": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage6",
+      "y": 270
+    },
+    "facing=north,portions=1": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage7"
+    },
+    "facing=east,portions=1": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage7",
+      "y": 90
+    },
+    "facing=south,portions=1": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage7",
+      "y": 180
+    },
+    "facing=west,portions=1": {
+      "model": "bsfdcompat:block/prepared_meal_display_stage7",
+      "y": 270
+    }
+  }
+}

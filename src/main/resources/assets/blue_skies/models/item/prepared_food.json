@@ -1,0 +1,17 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "blue_skies:item/food/prepared_food_bowl",
+    "layer1": "blue_skies:item/food/prepared_food_0",
+    "layer2": "blue_skies:item/food/prepared_food_1",
+    "layer3": "blue_skies:item/food/prepared_food_2"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "bsfdcompat:item/stir_fry"
+    }
+  ]
+}

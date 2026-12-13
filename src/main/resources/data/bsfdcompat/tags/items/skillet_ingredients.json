@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "#forge:raw_meat",
+    "#forge:raw_fishes",
+    "#forge:vegetables",
+    "#forge:salad_ingredients",
+    "#forge:crops/rice",
+    "#forge:eggs",
+    "#forge:pasta/raw_pasta",
+    "#forge:nuts",
+    "#forge:mushrooms",
+    "minecraft:poisonous_potato",
+    "farmersdelight:pumpkin_slice",
+    "minecraft:kelp",
+    "minecraft:enchanted_golden_apple",
+    "minecraft:golden_apple",
+    "minecraft:golden_carrot"
+  ]
+}

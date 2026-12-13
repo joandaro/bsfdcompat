@@ -3,6 +3,7 @@ package com.jos.bsfdcompat.registry;
 import com.jos.bsfdcompat.*;
 import com.jos.bsfdcompat.block.BlueCookingPotBlock;
 import com.jos.bsfdcompat.block.BlueCookingPotBlockEntity;
+import com.jos.bsfdcompat.item.BlueCookingPotItem;
 import com.jos.bsfdcompat.item.BlueKnifeItem;
 import com.jos.bsfdcompat.item.BlueKnifeRecipe;
 import com.legacy.blue_skies.items.util.SkiesItemTier;
@@ -16,8 +17,9 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import vectorwing.farmersdelight.common.item.CookingPotItem;
 import vectorwing.farmersdelight.common.registry.ModBlocks;
+import com.jos.bsfdcompat.block.PreparedMealDisplayBlock;
+import com.jos.bsfdcompat.block.PreparedMealDisplayBlockEntity;
 
 public final class KitchenRegistry {
     public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, BSFDCompat.MODID);
@@ -31,7 +33,7 @@ public final class KitchenRegistry {
     public static final RegistryObject<Block> BLUE_SKIES_COOKING_POT = BLOCKS.register("blue_skies_cooking_pot",
             () -> new BlueCookingPotBlock(BlockBehaviour.Properties.copy(ModBlocks.COOKING_POT.get())));
     public static final RegistryObject<Item> BLUE_SKIES_COOKING_POT_ITEM = ITEMS.register("blue_skies_cooking_pot",
-            () -> new CookingPotItem(BLUE_SKIES_COOKING_POT.get(), new Item.Properties().stacksTo(1)));
+            () -> new BlueCookingPotItem(BLUE_SKIES_COOKING_POT.get(), new Item.Properties().stacksTo(1)));
     public static final RegistryObject<BlockEntityType<BlueCookingPotBlockEntity>> COOKING_POT_BLOCK_ENTITY =
             BLOCK_ENTITIES.register("blue_skies_cooking_pot", () -> BlockEntityType.Builder.of(
                     BlueCookingPotBlockEntity::new, BLUE_SKIES_COOKING_POT.get()).build(null));
@@ -41,6 +43,15 @@ public final class KitchenRegistry {
     public static final RegistryObject<Item> DIOPSIDE_KNIFE = knife("diopside_knife", SkiesItemTier.DIOPSIDE, 5.5F, 1.6F);
     public static final RegistryObject<Item> CHAROITE_KNIFE = knife("charoite_knife", SkiesItemTier.CHAROITE, 4.5F, 2.0F);
     public static final RegistryObject<Item> HORIZONITE_KNIFE = knife("horizonite_knife", SkiesItemTier.HORIZONITE, 3.5F, 2.0F);
+
+    public static final RegistryObject<PreparedMealDisplayBlock> PREPARED_MEAL_DISPLAY =
+            BLOCKS.register("prepared_meal_display", () -> new PreparedMealDisplayBlock(
+                    BlockBehaviour.Properties.copy(ModBlocks.RICE_ROLL_MEDLEY_BLOCK.get())
+                            .noOcclusion().noLootTable()));
+
+    public static final RegistryObject<BlockEntityType<PreparedMealDisplayBlockEntity>> PREPARED_MEAL_DISPLAY_ENTITY =
+            BLOCK_ENTITIES.register("prepared_meal_display", () -> BlockEntityType.Builder.of(
+                    PreparedMealDisplayBlockEntity::new, PREPARED_MEAL_DISPLAY.get()).build(null));
 
     private KitchenRegistry() {
     }

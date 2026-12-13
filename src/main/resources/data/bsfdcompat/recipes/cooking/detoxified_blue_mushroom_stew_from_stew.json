@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "bsfdcompat:blue_mushroom_stew"
+    }
+  ],
+  "result": {
+    "item": "bsfdcompat:detoxified_blue_mushroom_stew",
+    "count": 1
+  },
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 1800,
+  "experience": 1.0,
+  "recipe_book_tab": "meals"
+}

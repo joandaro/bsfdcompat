@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bsfdcompat:item/stir_fry_base",
+    "layer1": "bsfdcompat:item/stir_fry_0",
+    "layer2": "bsfdcompat:item/stir_fry_1",
+    "layer3": "bsfdcompat:item/stir_fry_2"
+  }
+}
